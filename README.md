@@ -19,7 +19,7 @@ C++ | Python | Java | SQL
 
 **Libraries & Frameworks**
 
-NumPy | Pandas | Scikit-learn | Streamlit
+NumPy | Pandas | Matplotlib | Scikit-learn | Streamlit
 
 **Tools**
 
@@ -64,5 +64,5 @@ C++ implementations and practical assignments covering data structures and algor
 ## 🤝 Connect With Me
 
 [GitHub](https://github.com/ansariuvaish)  
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/uvaish-ansari01/)
 
